@@ -14,9 +14,9 @@
       "mode": "view"
     },
     {
-      "name": "open-instance",
-      "title": "Open Instance",
-      "description": "Opens a Roblox Instance with Selected Account",
+      "name": "switch-account",
+      "title": "Switch Account",
+      "description": "Opens Roblox with the Selected Account",
       "mode": "view"
     },
     {

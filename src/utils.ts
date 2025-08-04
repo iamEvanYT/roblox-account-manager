@@ -1,5 +1,5 @@
 import { execSync } from "child_process";
-import { showToast, Toast } from "@raycast/api";
+import { showHUD, showToast, Toast } from "@raycast/api";
 import { getAuthenticationTicket, fetchUserInfo, fetchUserHeadshot, validateRobloxCookie } from "./roblox-api";
 
 export interface RobloxAccount {
@@ -33,7 +33,9 @@ export async function openRobloxWithAccount(account: RobloxAccount) {
     // Open Roblox directly using the system's default Roblox installation
     execSync(`open "${authUrl}"`, { encoding: "utf8" });
 
-    await showToast(Toast.Style.Success, `Opened Roblox for ${account.displayName || account.username}`);
+    const message = `Opened Roblox for ${account.displayName || account.username}`;
+    await showToast(Toast.Style.Success, message);
+    await showHUD(message);
   } catch (error) {
     console.error("Failed to open Roblox:", error);
     await showToast(Toast.Style.Failure, "Failed to open Roblox. Make sure Roblox is installed.");
