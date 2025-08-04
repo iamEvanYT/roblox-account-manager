@@ -1,34 +1,67 @@
-# Roblox Account Manager
+<div align="center">
+    <img src="./assets/extension-icon.png" width="50" />
 
-A Raycast extension that manages multiple Roblox accounts and lets you open multiple Roblox instances at one time.
+<h1>
+        Roblox Account Manager
+</h1>
+
+Raycast Extension for managing multiple Roblox accounts and opening multiple instances
+
+<p>
+    <a href="https://github.com/raycast/extensions/blob/master/LICENSE">
+        <img src="https://img.shields.io/badge/license-MIT-blue.svg"
+            alt="raycast-extensions is released under the MIT license." />
+    </a>
+    <img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs welcome!" />
+    <a href="https://x.com/intent/follow?screen_name=iamEvanYT">
+        <img src="https://img.shields.io/twitter/follow/iamEvanYT.svg?label=Follow%20@iamEvanYT"
+            alt="Follow @iamEvanYT" />
+    </a>
+    </a>
+</p>
+</div>
+
+## Information
+
+This extension manages multiple Roblox accounts and allows you to quickly switch between them. It securely stores your account cookies locally and automatically fetches profile information including usernames, display names, and profile pictures.
 
 ## Features
 
-- **Add Account**: Easily add Roblox accounts by pasting your cookie - username and profile info are fetched automatically
-- **List Accounts**: View all your connected Roblox accounts with profile pictures and last used timestamps
-- **Open Instance**: Quickly open Roblox with a specific account (prioritizes Roblox app, falls back to browser)
+### Account Management
+
+- **Add Accounts**: Easily add Roblox accounts by pasting your `.ROBLOSECURITY` cookie
+- **Auto-Fetch Profile Info**: Username, display name, and profile picture are automatically retrieved
+- **Secure Local Storage**: All account data is stored locally and securely on your device
+- **Duplicate Prevention**: Prevents adding the same account multiple times
+
+### Account Operations
+
+- **List All Accounts**: View all your connected Roblox accounts with profile pictures and last used timestamps
+- **Switch Accounts**: Quickly open Roblox with any of your saved accounts
+- **Edit Account Details**: Modify account information as needed
+- **Delete Accounts**: Remove accounts you no longer need
+- **Copy Account Info**: Copy account details to clipboard for easy sharing
+
+### Smart Account Switching
+
+- **Direct App Launch**: Opens Roblox directly using authentication tickets
+- **Usage Tracking**: Tracks when each account was last used
+- **Smart Sorting**: Accounts are sorted by last used (most recent first)
+- **Search Functionality**: Quickly find accounts using the search bar
 
 ## Commands
 
 ### Add Account
 
-- Simply paste your Roblox `.ROBLOSECURITY` cookie
-- The extension automatically fetches your username, display name, and profile picture
-- Validates cookie format and prevents duplicate accounts
+Add a new Roblox account to your collection by providing your `.ROBLOSECURITY` cookie.
 
 ### List Accounts
 
-- Shows all your saved accounts with profile pictures
-- Displays last used timestamps
-- Allows you to edit, delete, or open Roblox with each account
-- Copy account information to clipboard
+View and manage all your saved Roblox accounts with options to edit, delete, or launch Roblox.
 
-### Open Instance
+### Switch Account
 
-- Quick access to open Roblox with any of your accounts
-- Multiple options: Home, Studio, Games, Profile, Inventory, Catalog
-- Prioritizes opening the Roblox app, falls back to browser if needed
-- Tracks usage timestamps
+Quick access to open Roblox with any of your saved accounts - perfect for switching between multiple accounts.
 
 ## How to Get Your Roblox Cookie
 
@@ -39,28 +72,14 @@ A Raycast extension that manages multiple Roblox accounts and lets you open mult
 
 ⚠️ **Security Note**: Your cookies are stored locally and securely. Never share your Roblox cookie with anyone else.
 
-## Installation
-
-This extension is designed for [Raycast](https://raycast.com/). Install Raycast first, then add this extension.
-
 ## Requirements
 
 - macOS
-- Raycast
-- Roblox app (optional, will use browser as fallback)
+- [Raycast](https://raycast.com/)
+- Roblox app (for direct launching)
 
-## Development
+## Installation
 
-```bash
-# Install dependencies
-npm install
-
-# Start development mode
-npm run dev
-
-# Build for production
-npm run build
-
-# Lint code
-npm run lint
-```
+1. Install [Raycast](https://raycast.com/) if you haven't already
+2. Add this extension to your Raycast
+3. Use the "Add Account" command to get started
